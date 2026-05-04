@@ -2,6 +2,28 @@
 
 Pack de configuration pour deux projets Claude (Anthropic) au service d'un stagiaire de la Direction Communication de l'UEMF, simultanément étudiant en M2 SIC, dont le mémoire porte sur l'UEMF elle-même.
 
+## Installation en une commande (Windows, PowerShell)
+
+```powershell
+irm https://raw.githubusercontent.com/AmOmar98/com-uemf/main/install-remote.ps1 | iex
+```
+
+Cela télécharge le repo dans `~\Desktop\COM-UEMF\` et synchronise les skills dans le `.claude/skills/` de chaque projet (project-scoped, plus d'écrasement du global).
+
+Variantes :
+
+```powershell
+# installer aussi en global (~/.claude/skills/), avec backup automatique
+$env:COM_UEMF_GLOBAL = "1"; irm https://raw.githubusercontent.com/AmOmar98/com-uemf/main/install-remote.ps1 | iex
+
+# choisir un autre dossier d'installation
+$env:COM_UEMF_DEST = "D:\Travail\COM-UEMF"; irm https://raw.githubusercontent.com/AmOmar98/com-uemf/main/install-remote.ps1 | iex
+```
+
+Ensuite : `cd Desktop\COM-UEMF\01_Projet_Comm_UEMF ; claude`. Le `CLAUDE.md` et les hooks se chargent automatiquement.
+
+> Sans Claude Code installé ? Lance d'abord : `irm https://claude.ai/install.ps1 | iex`.
+
 Ce dossier contient tout ce qu'il faut pour mettre en place le système décrit dans `PRD_UEMF_v2.md` :
 
 - Les **instructions système** à coller dans les deux projets Claude
