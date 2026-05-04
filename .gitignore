@@ -1,0 +1,28 @@
+# Backups générés par install.ps1
+*.backup-*
+
+# Recherche / matériel de référence (pas publié)
+_research/
+
+# Sync : .claude/skills/ est régénéré par install.ps1 à partir de skills/ (source de vérité)
+**/.claude/skills/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Drafts privés (jamais publier)
+brouillons/
+livrables/
+chapitres/
+terrain/
+biblio-locale/
+
+# Données sensibles (jamais publier)
+*.local.md
+*.private.md
+table-correspondance-pseudonymes.*
